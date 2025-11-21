@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alisher Shavkharov - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    header {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header img {
+      max-width: 180px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 20px;
+      color: #aaa;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    section h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      font-size: 18px;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    ul li {
+      margin: 10px 0;
+    }
+
+    .dark {
+      background: #f5f5f7;
+    }
+
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://cdnn21.img.ria.ru/images/07e5/06/19/1738581186_0:58:2944:1714_1920x0_80_0_0_424cad46b2d8f5f098411f665c3f2f6e.jpg" alt="Alisher Shavkharov (Elon Musk style)" />
+    <h1>Alisher Shavkharov</h1>
+    <p>60 Years Old • Innovator • Mentor • Tech Visionary</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I am Alisher, a 60-year-old innovator with decades of experience in technology, entrepreneurship, and design.  
+      Over the years, I have built products, led teams, and mentored young professionals.  
+      My philosophy remains rooted in simplicity, elegance, and functionality — values that have guided my lifelong journey.
+    </p>
+  </section>
+
+  <section class="dark">
+    <h2>Skills</h2>
+    <ul>
+      <li>Advanced Software Engineering</li>
+      <li>Leadership & Mentorship</li>
+      <li>AI & Machine Learning</li>
+      <li>Business Strategy & Innovation</li>
+      <li>Public Speaking & Communication</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <p>
+      • Founded multiple startups in clean energy and AI. <br>
+      • Developed enterprise-level software solutions used internationally. <br>
+      • Led research initiatives in renewable energy technologies. <br>
+      • Mentored hundreds of students and young engineers.  
+    </p>
+  </section>
+
+  <section class="dark">
+    <h2>Experience</h2>
+    <p>
+      With 40+ years in the tech industry, I have worked across startups, corporations, and research institutions.  
+      I have spoken at global conferences, advised companies on innovation strategies, and contributed to open-source communities.  
+      My journey has been about building, teaching, and inspiring.
+    </p>
+  </section>
+
+  <section>
+    <h2>Interests</h2>
+    <p>
+      I remain passionate about AI, space exploration, and sustainable energy.  
+      Beyond technology, I enjoy chess, literature, and traveling to learn from diverse cultures.  
+      I continue to follow innovators who inspire bold thinking and action.
+    </p>
+  </section>
+
+  <section class="dark">
+    <h2>Future Goals</h2>
+    <p>
+      At 60, my goal is to leave a legacy of innovation and mentorship.  
+      I want to support projects that advance humanity — from AI ethics to clean energy solutions.  
+      My vision is to empower the next generation of engineers and entrepreneurs to dream big and act boldly.
+    </p>
+  </section>
+
+
+<section>
+    <h2>Achievements</h2>
+    <p>
+      • Built and scaled technology companies that impacted thousands of people worldwide. <br>
+      • Published research papers on AI and renewable energy solutions. <br>
+      • Received awards for innovation and leadership in the tech industry. <br>
+      • Delivered keynote speeches at international conferences. <br>
+      • Mentored generations of students and young professionals, many of whom became successful entrepreneurs.  
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2025 Alisher Shavkharov. Inspired by Apple design philosophy.
+  </footer>
+</body>
+</html>
